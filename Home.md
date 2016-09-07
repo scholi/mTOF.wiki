@@ -17,4 +17,4 @@ For informations about the ITM,ITA and ITS file format please refer to the githu
 
 `imshow(I,[vmin,vmax])`
 
-Be careful the getImageSumByName will find take your argument as a regexp. This means that looking at 'Au' might sum the peaks 'Au-', 'AuO-', 'AuO_2-', 'AuTi-', 'AuTiO-','AuTiO_2-', etc... If you want only the peak Au and have no idea what a regexp is, just use '^Au-$' ('^' means the beginning of the line and '$' the end)
+Be careful the getImageSumByName will find take your argument as a regexp. This means that looking at 'Au' might sum the peaks 'Au-', 'AuO-', 'AuO_2-', 'AuTi-', 'AuTiO-','AuTiO_2-', etc... If you want only the peak Au and have no idea what a regexp is, just use '^Au-$' ('^' means the beginning of the line and '$' the end). You can get a very good selectivity like all Gold peaks without Titanium with '^[^(Ti)]*Au[^(Ti)]*$'
