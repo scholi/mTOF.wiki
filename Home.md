@@ -8,7 +8,9 @@ For informations about the ITM,ITA and ITS file format please refer to the githu
 `A.Peaks % <- will display you a list of the peaks. The first column is the channel ID which is taken by getImageById. The three last columns are the center, lower and upper mass of the peak.`
 
 `[I,ch] = A.getImageSumByName('Au');`
+
 `ch % <- show the peaks that will be summed in the image`
+
 `vmin = min(I(:));`
 
 `vmax = max(I(:));`
