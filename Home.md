@@ -2,7 +2,8 @@ Welcome to the mTOF wiki!
 
 For informations about the ITM,ITA and ITS file format please refer to the github of [pyTOF](https://github.com/scholi/pyTOF)
 
-##How to use this script?
+#How to use this script?
+## ITA files
 `A = ITA(filename);`
 
 `A.Peak`
@@ -33,3 +34,12 @@ Please note that the scan id start by 0 and thus finish by the variable Nscan-1.
 `[I,ch] = A.getImageSumByMass([197]); % Au peak for all scans`
 
 `[I,ch] = A.getImageSumByMass([197],10:A.Nscan-1); % Au peaks skipping the first 10 scans`
+
+## ITS files
+`filename = 'Path to your ITS file';`
+
+`S = ITS(filename);`
+
+`[masses,Data] = S.getSpectra(0); % retrieve the first spectrum in the file`
+
+`plot(masses,Data) % plot the Intensity vs the masses`
