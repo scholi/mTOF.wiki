@@ -3,7 +3,7 @@ Welcome to the mTOF wiki!
 For informations about the ITM,ITA and ITS file format please refer to the github of [pyTOF](https://github.com/scholi/pyTOF)
 
 ##How to use this script?
-`A = ITA(filename)`
+`A = ITA(filename);`
 
 `A.Peak`
 
