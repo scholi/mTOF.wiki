@@ -11,7 +11,7 @@ For informations about the ITM,ITA and ITS file format please refer to the githu
 A.Peak will display you a list of the peaks. The first column is the channel ID which is taken by getImageById. The three last columns are the center, lower and upper mass of the peak.
 
 ###Retrieve Image by Peak Name
-`[I,ch] = A.getImageSumByName('Au');`
+`[I,ch] = A.getAddedImageByName('Au');`
 
 `ch % <- show the peaks that will be summed in the image`
 
@@ -24,8 +24,7 @@ A.Peak will display you a list of the peaks. The first column is the channel ID 
 Be careful the getImageSumByName will find take your argument as a regexp. This means that looking at 'Au' might sum the peaks 'Au-', 'AuO-', 'AuO_2-', 'AuTi-', 'AuTiO-','AuTiO_2-', etc... If you want only the peak Au and have no idea what a regexp is, just use '^Au-$' ('^' means the beginning of the line and '$' the end). You can get a very good selectivity like all Gold peaks without Titanium with '^[^(Ti)]*Au[^(Ti)]*$'
 
 #### Scans
-By default the function retrieve the sum of all scans. You can for example skip the first 10 scans as follow:
-
+The function getAddedImageByName uses the sum of all the scans. You can retrieve the sum of spcific scans as follow:
 `[I,ch] = A.getImageSumByName('Au',10:A.Nscan-1);`
 
 Please note that the scan id start by 0 and thus finish by the variable Nscan-1.
