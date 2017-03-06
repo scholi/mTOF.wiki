@@ -30,7 +30,7 @@ The function getAddedImageByName uses the sum of all the scans. You can retrieve
 Please note that the scan id start by 0 and thus finish by the variable Nscan-1.
 
 ### Retrieve Image by Mass List
-`[I,ch] = A.getImageSumByMass([197]); % Au peak for all scans`
+`[I,ch] = A.getAddedImageByMass([197]); % Au peak for all scans`
 
 `[I,ch] = A.getImageSumByMass([197],10:A.Nscan-1); % Au peaks skipping the first 10 scans`
 
